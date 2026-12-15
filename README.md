@@ -38,11 +38,6 @@ A competitive programming cheatsheet (team notebook) made by **GMAC**, a team fr
       <br/><a href="https://github.com/ramasn"><b>ramasn</b></a>
     </td>
   </tr>
-  <tr>
-    <td align="center" valign="top"><sub>Polikarpus Arya Pradhanika</sub></td>
-    <td align="center" valign="top"><sub>Daniel Anantadhirya Adyawisesa Linan</sub></td>
-    <td align="center" valign="top"><sub>Rama Sulaiman Nurcahyo</sub></td>
-  </tr>
 </table>
 
 </div>
