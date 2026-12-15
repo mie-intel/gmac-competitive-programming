@@ -17,30 +17,17 @@
 
 ## About
 
-A competitive programming cheatsheet (team notebook) made by **GMAC**, a team from Universitas Gadjah Mada. This repository is kept as an archive, so feel free to use it as a reference.
+A competitive programming cheatsheet (team notebook) made by **GMAC**, short for **Gadjah Mada Anak CP**, a competitive programming team from Universitas Gadjah Mada. This repository is kept as an archive, so feel free to use it as a reference.
 
 ## Team
 
-<div align="center">
-
-<table width="100%">
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/mie-intel"><img src="https://github.com/mie-intel.png?size=200" width="96" height="96" alt="mie-intel"/></a>
-      <br/><a href="https://github.com/mie-intel"><b>mie-intel</b></a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/Anantadhirya"><img src="https://github.com/Anantadhirya.png?size=200" width="96" height="96" alt="Anantadhirya"/></a>
-      <br/><a href="https://github.com/Anantadhirya"><b>Anantadhirya</b></a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ramasn"><img src="https://github.com/ramasn.png?size=200" width="96" height="96" alt="ramasn"/></a>
-      <br/><a href="https://github.com/ramasn"><b>ramasn</b></a>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <a href="https://github.com/mie-intel" title="mie-intel"><img src="https://wsrv.nl/?url=github.com/mie-intel.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="110" alt="mie-intel"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Anantadhirya" title="Anantadhirya"><img src="https://wsrv.nl/?url=github.com/Anantadhirya.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="110" alt="Anantadhirya"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/ramasn" title="ramasn"><img src="https://wsrv.nl/?url=github.com/ramasn.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="110" alt="ramasn"/></a>
+</p>
 
 ## Contents
 
