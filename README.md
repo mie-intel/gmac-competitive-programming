@@ -26,15 +26,15 @@ A competitive programming cheatsheet (team notebook) made by **GMAC**, short for
   <tr>
     <td align="center" valign="top" width="140">
       <a href="https://github.com/mie-intel"><img src="https://wsrv.nl/?url=github.com/mie-intel.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="100" height="100" alt="mie-intel"/></a>
-      <br/><a href="https://github.com/mie-intel"><sub><b>mie-intel</b></sub></a>
+      <br/><a href="https://github.com/mie-intel"><b>mie-intel</b></a>
     </td>
     <td align="center" valign="top" width="140">
       <a href="https://github.com/Anantadhirya"><img src="https://wsrv.nl/?url=github.com/Anantadhirya.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="100" height="100" alt="Anantadhirya"/></a>
-      <br/><a href="https://github.com/Anantadhirya"><sub><b>Anantadhirya</b></sub></a>
+      <br/><a href="https://github.com/Anantadhirya"><b>Anantadhirya</b></a>
     </td>
     <td align="center" valign="top" width="140">
       <a href="https://github.com/ramasn"><img src="https://wsrv.nl/?url=github.com/ramasn.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="100" height="100" alt="ramasn"/></a>
-      <br/><a href="https://github.com/ramasn"><sub><b>ramasn</b></sub></a>
+      <br/><a href="https://github.com/ramasn"><b>ramasn</b></a>
     </td>
   </tr>
 </table>
