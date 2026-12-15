@@ -21,13 +21,24 @@ A competitive programming cheatsheet (team notebook) made by **GMAC**, short for
 
 ## Team
 
-<p align="center">
-  <a href="https://github.com/mie-intel" title="mie-intel"><img src="https://wsrv.nl/?url=github.com/mie-intel.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="110" alt="mie-intel"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Anantadhirya" title="Anantadhirya"><img src="https://wsrv.nl/?url=github.com/Anantadhirya.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="110" alt="Anantadhirya"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/ramasn" title="ramasn"><img src="https://wsrv.nl/?url=github.com/ramasn.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="110" alt="ramasn"/></a>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top" width="140">
+      <a href="https://github.com/mie-intel"><img src="https://wsrv.nl/?url=github.com/mie-intel.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="100" height="100" alt="mie-intel"/></a>
+      <br/><a href="https://github.com/mie-intel"><sub><b>mie-intel</b></sub></a>
+    </td>
+    <td align="center" valign="top" width="140">
+      <a href="https://github.com/Anantadhirya"><img src="https://wsrv.nl/?url=github.com/Anantadhirya.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="100" height="100" alt="Anantadhirya"/></a>
+      <br/><a href="https://github.com/Anantadhirya"><sub><b>Anantadhirya</b></sub></a>
+    </td>
+    <td align="center" valign="top" width="140">
+      <a href="https://github.com/ramasn"><img src="https://wsrv.nl/?url=github.com/ramasn.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="100" height="100" alt="ramasn"/></a>
+      <br/><a href="https://github.com/ramasn"><sub><b>ramasn</b></sub></a>
+    </td>
+  </tr>
+</table>
+</div>
 
 ## Contents
 
