@@ -1,45 +1,89 @@
+<div align="center">
+
 # GMAC Cheatsheet
 
-Competitive programming cheatsheet (team notebook) of **GMAC**, a competitive programming team from **Universitas Gadjah Mada (UGM)**.
+**Competitive Programming Team Notebook**<br/>
+<sub>Universitas Gadjah Mada</sub>
 
-This repository is kept as an archive. Feel free to use it as a reference.
+<br/>
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Status](https://img.shields.io/badge/status-archived-lightgrey?style=flat-square)
+
+</div>
+
+---
+
+## About
+
+A competitive programming cheatsheet (team notebook) made by **GMAC**, a team from Universitas Gadjah Mada. This repository is kept as an archive, so feel free to use it as a reference.
 
 ## Team
 
-- Polikarpus Arya Pradhanika ([@mie-intel](https://github.com/mie-intel))
-- Daniel Anantadhirya ([@Anantadhirya](https://github.com/Anantadhirya))
-- Rama Sulaiman Nurcahyo ([@ramasn](https://github.com/ramasn))
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/mie-intel">
+        <img src="https://github.com/mie-intel.png?size=200" width="96" alt="mie-intel"/>
+        <br/><b>mie-intel</b>
+      </a>
+      <br/><sub>Polikarpus Arya Pradhanika</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/Anantadhirya">
+        <img src="https://github.com/Anantadhirya.png?size=200" width="96" alt="Anantadhirya"/>
+        <br/><b>Anantadhirya</b>
+      </a>
+      <br/><sub>Daniel Anantadhirya</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/ramasn">
+        <img src="https://github.com/ramasn.png?size=200" width="96" alt="ramasn"/>
+        <br/><b>ramasn</b>
+      </a>
+      <br/><sub>Rama Sulaiman Nurcahyo</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+## Contents
+
+| # | Section | Topics |
+|:-:|---|---|
+| 1 | **Math** | Extended Euclid, Barrett reduction, Miller-Rabin, NTT / FFT, convolution, BigInt, XOR basis, matrix, CRT |
+| 2 | **Polynomial Operation** | Inverse, logarithm, exponentiation, modulo |
+| 3 | **Graph** | DSU on tree, SCC (Kosaraju / Tarjan), articulation & bridge, HLD, bipartite matching, max flow (Edmonds-Karp, Dinic, push-relabel) |
+| 4 | **Data Structure** | PBDS, Fenwick tree, treap, Li-Chao tree, dynamic & persistent segment tree, `gp_hash_table` |
+| 5 | **Geometry** | Geometry templates, convex hull |
+| 6 | **Miscellaneous** | Fast input, DSU rollback, hashing, Z, Manacher, suffix array, KMP, Aho-Corasick |
+| 7 | **Mod** | Convex hull trick, sum over subsets (SOS DP) |
+| 8 | **Abstract Algebra** | Todd-Coxeter algorithm |
+| 9 | **Regex** | C++ `<regex>` usage and common patterns |
 
 ## Repository Structure
 
 ```
 .
-├── main.tex             # Cheatsheet content
-└── gmaccheatsheet.cls   # LaTeX class (A4, two-column layout, header, code listing style)
+├── main.tex              # cheatsheet content
+├── gmaccheatsheet.cls    # LaTeX class: A4, two-column, header, code style
+└── README.md
 ```
 
-## Contents
-
-| Section | Topics |
-|---|---|
-| Math | Extended Euclid, Barrett reduction, Miller-Rabin, NTT/FFT, convolution, BigInt, XOR basis, matrix, CRT |
-| Polynomial Operation | Inverse, logarithm, exponentiation, modulo |
-| Graph | DSU on tree, SCC (Kosaraju/Tarjan), articulation & bridge, HLD, bipartite matching, max flow (Edmonds-Karp, Dinic, push-relabel) |
-| Data Structure | PBDS, Fenwick tree, treap, Li-Chao tree, dynamic & persistent segment tree, gp_hash_table |
-| Geometry | Geometry templates, convex hull |
-| Miscellaneous | Fast input, DSU rollback, hashing, Z, Manacher, suffix array, KMP, Aho-Corasick |
-| Mod | Convex hull trick, sum over subsets (SOS DP) |
-| Abstract Algebra | Todd-Coxeter algorithm |
-| Regex | C++ `<regex>` usage and common patterns |
-
-Code snippets are written in C++.
-
 ## Build
-
-Compile with `pdflatex`:
 
 ```bash
 pdflatex main.tex
 ```
 
-Or upload both files to [Overleaf](https://www.overleaf.com) and compile `main.tex`.
+Or upload `main.tex` and `gmaccheatsheet.cls` to [Overleaf](https://www.overleaf.com), then compile `main.tex`.
+
+---
+
+<div align="center">
+<sub>Made by GMAC · Universitas Gadjah Mada</sub>
+</div>
