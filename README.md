@@ -23,23 +23,23 @@ A competitive programming cheatsheet (team notebook) made by **GMAC**, a team fr
 
 <div align="center">
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="160">
+    <td align="center" width="33%">
       <a href="https://github.com/mie-intel">
         <img src="https://github.com/mie-intel.png?size=200" width="96" alt="mie-intel"/>
         <br/><b>mie-intel</b>
       </a>
       <br/><sub>Polikarpus Arya Pradhanika</sub>
     </td>
-    <td align="center" width="160">
+    <td align="center" width="33%">
       <a href="https://github.com/Anantadhirya">
         <img src="https://github.com/Anantadhirya.png?size=200" width="96" alt="Anantadhirya"/>
         <br/><b>Anantadhirya</b>
       </a>
-      <br/><sub>Daniel Anantadhirya</sub>
+      <br/><sub>Daniel Anantadhirya Adyawisesa Linan</sub>
     </td>
-    <td align="center" width="160">
+    <td align="center" width="33%">
       <a href="https://github.com/ramasn">
         <img src="https://github.com/ramasn.png?size=200" width="96" alt="ramasn"/>
         <br/><b>ramasn</b>
