@@ -21,7 +21,6 @@ A competitive programming cheatsheet (team notebook) made by **GMAC**, short for
 
 ## Team
 
-<div align="center">
 <table>
   <tr>
     <td align="center" valign="top" width="140">
@@ -38,7 +37,6 @@ A competitive programming cheatsheet (team notebook) made by **GMAC**, short for
     </td>
   </tr>
 </table>
-</div>
 
 ## Contents
 
